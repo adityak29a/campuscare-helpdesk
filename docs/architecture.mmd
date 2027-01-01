@@ -1,0 +1,7 @@
+flowchart LR
+    A[React dashboard] -->|HTTPS /api/v1| B[FastAPI service]
+    B --> C[Validation and transition rules]
+    C -->|Authenticated server-to-server request| D[Frappe Helpdesk API]
+    D --> E[HD Ticket]
+    D --> F[Campus Ticket Event]
+    E <-->|same Frappe request transaction| F

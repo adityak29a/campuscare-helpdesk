@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Campus Wi-Fi drops in the central library",
+    "description": "The Wi-Fi connection disconnects every few minutes on the second floor of the central library. The issue affects online research and lecture access.",
+    "category": "Network",
+    "requester_email": "ananya.sharma@campus.edu"
+  },
+  {
+    "title": "MATLAB license activation error",
+    "description": "MATLAB reports that the license server cannot be reached from the engineering laboratory machines.",
+    "category": "Software",
+    "requester_email": "rohan.mehta@campus.edu"
+  },
+  {
+    "title": "Projector not detecting HDMI input",
+    "description": "The projector in Seminar Hall B displays No Signal even after testing a second HDMI cable and another laptop.",
+    "category": "Hardware",
+    "requester_email": "sana.khan@campus.edu"
+  },
+  {
+    "title": "Unable to reset student portal password",
+    "description": "The password reset link expires immediately after requesting it from the student portal. Please verify the account recovery workflow.",
+    "category": "Account & Access",
+    "requester_email": "dev.patel@campus.edu"
+  },
+  {
+    "title": "Python environment missing pandas",
+    "description": "The data science lab image does not include pandas in the default Python environment, blocking a scheduled lab exercise.",
+    "category": "Software",
+    "requester_email": "isha.verma@campus.edu"
+  }
+]

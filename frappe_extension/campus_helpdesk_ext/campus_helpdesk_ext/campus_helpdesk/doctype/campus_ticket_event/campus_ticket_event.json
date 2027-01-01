@@ -1,0 +1,34 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "autoname": "hash",
+  "creation": "2026-12-31 00:00:00.000000",
+  "doctype": "DocType",
+  "engine": "InnoDB",
+  "field_order": ["ticket", "event_type", "from_status", "to_status", "note", "actor", "occurred_at"],
+  "fields": [
+    {"fieldname": "ticket", "fieldtype": "Link", "in_list_view": 1, "label": "Ticket", "options": "HD Ticket", "reqd": 1},
+    {"fieldname": "event_type", "fieldtype": "Select", "label": "Event Type", "options": "Ticket created\nStatus updated", "reqd": 1},
+    {"fieldname": "from_status", "fieldtype": "Data", "label": "From Status"},
+    {"fieldname": "to_status", "fieldtype": "Data", "label": "To Status", "reqd": 1},
+    {"fieldname": "note", "fieldtype": "Small Text", "label": "Note"},
+    {"fieldname": "actor", "fieldtype": "Data", "label": "Actor", "reqd": 1},
+    {"fieldname": "occurred_at", "fieldtype": "Datetime", "label": "Occurred At", "reqd": 1}
+  ],
+  "index_web_pages_for_search": 0,
+  "links": [],
+  "module": "Campus Helpdesk",
+  "name": "Campus Ticket Event",
+  "naming_rule": "Random",
+  "owner": "Administrator",
+  "permissions": [
+    {"create": 1, "delete": 0, "email": 0, "export": 1, "read": 1, "report": 1, "role": "System Manager", "share": 0, "write": 0},
+    {"create": 1, "delete": 0, "email": 0, "export": 1, "read": 1, "report": 1, "role": "Agent Manager", "share": 0, "write": 0},
+    {"create": 1, "delete": 0, "email": 0, "export": 1, "read": 1, "report": 1, "role": "Agent", "share": 0, "write": 0}
+  ],
+  "quick_entry": 0,
+  "sort_field": "occurred_at",
+  "sort_order": "ASC",
+  "states": [],
+  "track_changes": 0
+}

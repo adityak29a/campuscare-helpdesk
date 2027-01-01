@@ -1,0 +1,1 @@
+recursive-include campus_helpdesk_ext *.json *.py *.txt
