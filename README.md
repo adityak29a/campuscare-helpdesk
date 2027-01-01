@@ -39,6 +39,25 @@ API-based sample-data loader for Frappe.
 Backend workflow tests.
 Manual verification of ticket creation and status transitions.
 ---
+## Application Screenshots
+
+### Dashboard
+![CampusCare Dashboard](docs/screenshots/dashboard.png)
+
+### Create Ticket
+![Create Ticket](docs/screenshots/create-ticket-form.png)
+
+### Ticket Queue
+![Ticket Queue](docs/screenshots/ticket-queue-current.png)
+
+### Ticket Resolution
+![Resolution Workflow](docs/screenshots/resolution-workflow.png)
+
+### Frappe Helpdesk Integration
+![Frappe Tickets](docs/screenshots/frappe-ticket-list.png)
+
+### API Documentation
+![FastAPI Documentation](docs/screenshots/api-reference-full.png)
 2. System Architecture
 ```text
 ┌─────────────────────────────────────┐
@@ -467,47 +486,11 @@ campuscare-helpdesk/
 ├── README.md
 └── .gitignore
 ```
----
-16. Publish the Project on GitHub
-Before pushing the project, verify that private credentials are not staged.
-From the project root in PowerShell:
-```powershell
-git status --short
-```
-Check that the local backend environment file is ignored:
-```powershell
-git check-ignore -v backend/.env
-```
-Review the files before staging:
-```powershell
-git add .
-git status --short
-```
-Make sure `backend/.env` and any other private credential files are not staged.
-Then create a commit:
-```powershell
-git commit -m "Build CampusCare campus helpdesk assignment"
-```
-Set the branch name:
-```powershell
-git branch -M main
-```
-Add your GitHub repository as the remote if one is not already configured:
-```powershell
-git remote add origin https://github.com/<your-username>/campuscare-helpdesk.git
-```
-If `origin` already exists, update its URL instead:
-```powershell
-git remote set-url origin https://github.com/<your-username>/campuscare-helpdesk.git
-```
-Push the project:
-```powershell
-git push -u origin main
-```
+
 Submit the single GitHub repository URL requested by the assignment. If the repository is private, grant the reviewers access.
 Security reminder: Never publish API keys or secrets. Rotate credentials that have previously been exposed before submitting the repository.
 ---
-17. Conclusion
+16. Conclusion
 CampusCare demonstrates a full-stack campus IT helpdesk application using React, Python FastAPI and Frappe Helpdesk.
 The project covers ticket creation, backend validation, category mapping, controlled status transitions, resolution notes and persistent ticket history. It also demonstrates integration between a modern frontend, a Python API and an established helpdesk platform.
 The development process provided practical experience in application architecture, API integration, Frappe customization, environment configuration, debugging and software testing.
