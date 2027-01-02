@@ -543,7 +543,17 @@ campuscare-helpdesk/
 ├── README.md
 └── .gitignore
 ```
+## 🌐 Live Deployment
 
+**CampusCare – IIT Bombay Campus Helpdesk**
+
+- 🌍 Live Website: https://campuscare-web-wptv.onrender.com
+- ⚙️ Backend API: https://campuscare-helpdesk-1.onrender.com
+- 📚 API Documentation: https://campuscare-helpdesk-1.onrender.com/docs
+
+Deployment: Render
+Frontend: React + Vite
+Backend: FastAPI
 ## Conclusion
 
 CampusCare demonstrates a full-stack campus IT helpdesk application using React, Python FastAPI, and Frappe Helpdesk. It covers ticket creation, backend validation, category mapping, controlled status transitions, resolution notes, and persistent ticket history. The project also demonstrates integration between a modern frontend, a Python API, and an established helpdesk platform.
